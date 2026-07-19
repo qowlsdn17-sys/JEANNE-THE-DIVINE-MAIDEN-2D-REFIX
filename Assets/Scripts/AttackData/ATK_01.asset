@@ -18,6 +18,7 @@ MonoBehaviour:
   offset: {x: 0.12, y: -0.14}
   damageMultiplier: 1
   hitStopDuration: 0.05
+  mpRecoveryRatio: 1
   lightAttackGroggyRatio: 2
   heavyAttackGroggyRatio: 0
   heavyChargeGroggyRatio: 0
